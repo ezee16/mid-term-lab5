@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Weekly Diet & Exercise Tracker</title>
+<style>
+body {
+    font-family: Arial;
+    margin: 20px;
+    background-color: #f5f5f5;
+}
+.banner {
+    background: linear-gradient(135deg, #000000 0%, #000000 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 1px;
+}
+fieldset {
+    margin: 15px 0;
+    padding: 15px;
+    border: 2px solid #000000;
+    border-radius: 1px;
+    background-color: white;
+}
+    legend {
+    font-weight: bold;
+    color: #000000;
+    padding: 0 10px;
+}
+label {
+    display: block;
+    margin: 10px 0 5px 0;
+    font-weight: 500;
+}
+input, select, textarea {
+    width: 95%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 1px;
+}
+button {
+    padding: 10px 25px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 1px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+button[type="submit"] {
+    background-color: #000000;
+    color: white;
+}
+button[type="reset"] {
+    background-color: #000000;
+    color: white;
+}
+button:hover {
+    opacity: 0.9;
+}
+video {
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+<body>
+    <table width="90%" align="center" cellpadding="10" cellspacing="0">
+
+        <tr>
+            <td colspan="2">
+                <div class="banner">
+                    <h1> Weekly Diet & Exercise Tracker </h1>
+                        <p>Stay healthy, stay strong! Track your weekly progress here.</p>
+                    </div>
+                </td>
+            </tr>
+
+
+                <tr valign="top">
+
+                    <td width="50%">
+<form action="#" method="post">
+
+    <fieldset>
+        <legend> Personal Information</legend>
+        <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required>
+        <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="1" max="120" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+    <label for="gender">Gender:</label>
+        <select id="gender" name="gender">
+            <option value="">Select:</option>
+        <option value="male">Male</option>
+            <option value="female">Female</option>
+        <option value="other">Other</option>
+    </select>
+    </fieldset>
+
+
+        <fieldset>
+
+            <legend> Diet Tracking</legend>
+            <label for="breakfast">Breakfast:</label>
+            <input type="text" id="breakfast" name="breakfast" placeholder="Oatmeal, fruits">
+
+                <label for="lunch">Lunch:</label>
+                 <input type="text" id="lunch" name="lunch" placeholder="Chicken salad">
+
+                <label for="dinner">Dinner:</label>
+            <input type="text" id="dinner" name="dinner" placeholder="Grilled fish, vegetables">
+
+                <label for="snacks">Snacks:</label>
+                    <input type="text" id="snacks" name="snacks" placeholder="Nuts, yogurt">
+
+                <label for="water">Water Intake (glasses/day):</label>
+            <input type="number" id="water" name="water" min="0" max="20">
+
+                <label for="calories">Estimated Calories:</label>
+                    <input type="number" id="calories" name="calories" min="0">
+        </fieldset>
+
+
+            <fieldset>
+
+                    <legend>Exercise Tracking</legend>
+                    <label for="exercise-type">Type of Exercise:</label>
+                    <select id="exercise-type" name="exercise-type">
+
+                <option value="">Select...</option>
+                    <option value="cardio">Cardio</option>
+                <option value="strength">Strength Training</option>
+                    <option value="yoga">Yoga</option>
+                <option value="sports">Sports</option>
+                    <option value="walking">Walking/Running</option>
+                <option value="other">Other</option>
+            </select>
+
+                <label for="duration">Duration (minutes):</label>
+                <input type="number" id="duration" name="duration" min="0">
+
+                <label for="intensity">Intensity:</label>
+                    <select id="intensity" name="intensity">
+                <option value="">Select...</option>
+                    <option value="low">Low</option>
+                <option value="moderate">Moderate</option>
+                    <option value="high">High</option>
+
+            </select>
+                </fieldset>
+
+
+    <div style="text-align: center;">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </div>
+        </form>
+                </td>
+
+                    <td width="50%" align="center">
+                        
+    <h2 style="color: #000000;"> Fitness Motivation</h2>
+    <video width="100%" height="auto" controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+
+        </video>
+            <p style="margin-top: 20px; padding: 15px; background-color: white; border-radius:1px;">
+                <strong>Tip:</strong> Consistency is key! Discipline yourself!
+        </p>
+    </td>
+        </tr>
+    </table>    
+</body>
+</html>
